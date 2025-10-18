@@ -1,0 +1,33 @@
+:root {
+  --bg: #ffffff;            
+  --text: #111827;          
+  --slytherin: #1A472A;    
+  --silver: #d1d5db;       
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--text);
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(120deg, #ffffff, #f6fffa, #d4fbe7);
+  background-size: 200% 200%;
+  animation: subtleGradient 25s ease-in-out infinite;
+}
+
+a { color: var(--slytherin); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3 { font-family: inherit; }
+
+h1 { margin: 1rem 0; }
+p { margin: 0.5rem 0; }
+ul { padding-left: 1.25rem; }
+
+@keyframes subtleGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
